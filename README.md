@@ -55,7 +55,7 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-Add your deployed Streamlit link here after deployment.
+(https://athiya-taj-portfolio.streamlit.app/)
 
 ## 📫 Contact
 
